@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Chakra+Petch:wght@600;700&family=Great+Vibes&family=Noto+Sans+KR:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rubik:wght@600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-rubik: 'Rubik';
+  --font-chakra: 'Chakra Petch';
+  --font-barlow: 'Barlow Condensed';
+  --font-great-vibes: 'Great Vibes';
+  --font-jakarta: 'Plus Jakarta Sans';
+  --font-noto-kr: 'Noto Sans KR';
+  --ikigai-navy: #1B263B;
+  --ikigai-pinky: #F48FB1;
+  --ikigai-dull-blue: #415A77;
+  --ikigai-dull-gray: #778DA9;
+  --ikigai-washed-blue: #A9BCD0;
+  --ikigai-white: #FFFFFF;
+  --ikigai-light-gray: #F0F4F8;
+  --ikigai-vibrant-pink: #FF4D8D;
+  --ikigai-warm-orange: #FF8A5B;
+  --ikigai-electric-blue: #3A86FF;
+}
+
+html,
+body {
+  background-color: #F0F4F8;
+  color: #1B263B;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+
+  .pt-safe {
+    padding-top: max(0.75rem, env(safe-area-inset-top));
+  }
+
+  .scrapbook-card {
+    @apply relative rounded-3xl border-2 border-navy bg-white shadow-sticker;
+  }
+
+  .photocard-frame {
+    @apply relative overflow-hidden rounded-2xl border-2 border-navy bg-white p-2 shadow-photocard;
+  }
+
+  .dotted-divider {
+    background-image: radial-gradient(#778DA9 1.5px, transparent 1.5px);
+    background-size: 10px 6px;
+    background-repeat: repeat-x;
+    height: 6px;
+  }
+}
+
+/* Custom sleek scrollbar inside mobile shell */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(119, 141, 169, 0.45);
+  border-radius: 9999px;
+}

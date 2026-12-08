@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#1B263B"/>
+  <circle cx="256" cy="256" r="204" fill="#415A77" fill-opacity="0.38" stroke="#F48FB1" stroke-width="10" stroke-dasharray="16 20"/>
+  <path d="M256 64L274 114L324 132L274 150L256 200L238 150L188 132L238 114L256 64Z" fill="#FF4D8D"/>
+  <path d="M388 112L395 130L413 137L395 144L388 162L381 144L363 137L381 130L388 112Z" fill="#3A86FF"/>
+  <path d="M120 356L127 374L145 381L127 388L120 406L113 388L95 381L113 374L120 356Z" fill="#FF8A5B"/>
+  <text x="256" y="294" text-anchor="middle" fill="#FFFFFF" font-family="Arial Black, sans-serif" font-size="96" font-weight="900" letter-spacing="8">IKIGAI</text>
+  <text x="256" y="362" text-anchor="middle" fill="#F48FB1" font-family="Georgia, serif" font-style="italic" font-size="50">Maturín • Monagas</text>
+</svg>

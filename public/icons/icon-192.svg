@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <rect width="192" height="192" rx="44" fill="#1B263B"/>
+  <circle cx="96" cy="96" r="74" fill="#415A77" fill-opacity="0.4" stroke="#F48FB1" stroke-width="4" stroke-dasharray="6 8"/>
+  <path d="M96 26L102 44L120 50L102 56L96 74L90 56L72 50L90 44L96 26Z" fill="#FF4D8D"/>
+  <text x="96" y="114" text-anchor="middle" fill="#FFFFFF" font-family="Arial Black, sans-serif" font-size="38" font-weight="900" letter-spacing="3">IKIGAI</text>
+  <text x="96" y="142" text-anchor="middle" fill="#F48FB1" font-family="Georgia, serif" font-style="italic" font-size="22">Maturín Crew</text>
+</svg>
